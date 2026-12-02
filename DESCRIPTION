@@ -1,0 +1,10 @@
+Package: sleepTracker
+Title: Analyzing and Tracking Sleep Patterns 
+Version: 0.1.0
+Authors@R: 
+    person("Erik", "Pihl", , "epihl@usf.edu", role = c("aut", "cre"))
+Description: This package provides functions for analyzing and tracking sleep. The User is able to calculate average sleep, sleep duration, sleep consistency, sleep deficit and sleep goal completion. The package also provides visualizations of sleeping patterns over a certain time. 
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
