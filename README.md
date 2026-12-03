@@ -61,4 +61,8 @@ summary(record)
 The summary includes average sleep duration, sleep consistency,
 and the percentage of nights the sleep goal was reached.
 
+## AI Use Statement
+
+I used AI (ChatGPT) to assist with this project. This included troubleshooting errors I encountered in RStudio, assisting with the creation of the S3 class, and ensuring the package was uploaded to GitHub correctly.
+
 
