@@ -14,3 +14,5 @@ Config/testthat/edition: 3
 Depends: 
     R (>= 3.5)
 LazyData: true
+URL: https://github.com/erikpi99/sleepTracker
+BugReports: https://github.com/erikpi99/sleepTracker/issues
