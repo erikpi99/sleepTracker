@@ -9,8 +9,8 @@ Another feature is the user can visualize their sleep patterns with a bar chart.
 ## Installation 
 
 ```r
-# Install from the local package project
-devtools::install()
+# Install from GitHub
+devtools::install_github("erikpi99/sleepTracker")
 ```
 
 ## Functions 
